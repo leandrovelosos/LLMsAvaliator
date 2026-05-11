@@ -1,0 +1,18 @@
+{
+  "deepseek-coder_latest": {
+    "accuracy": 0.0,
+    "passed": 0,
+    "total": 10,
+    "avg_execution_time": 3.69700231552124,
+    "total_execution_time": 36.9700231552124,
+    "avg_loc": 10.9
+  },
+  "deepseek-r1_latest": {
+    "accuracy": 40.0,
+    "passed": 4,
+    "total": 10,
+    "avg_execution_time": 128.67904076576232,
+    "total_execution_time": 1286.7904076576233,
+    "avg_loc": 1.5
+  }
+}
